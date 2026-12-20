@@ -1,0 +1,97 @@
+{
+ "repo": "Solnest-AI/skool-money-leak-watch",
+ "slug": "money-leak-watch",
+ "version": "1.0.0",
+ "files": [
+  {
+   "path": ".env.example",
+   "digest": "cbbcd3492495502aeea47f82e16276637a543c6ef8102e5d6add63bd05403a16"
+  },
+  {
+   "path": ".gitignore",
+   "digest": "06c625fd77fd05622c28f841722dab3f94c09cd261de3e296b9aa5e41b81859f"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "digest": "46b5c7b2d7db34618be084d46694c8af3cac358069cd58f042a0c0c4de60561d"
+  },
+  {
+   "path": "CLAUDE.md",
+   "digest": "f5f1b9c1395cc4692dabf3dca8a09f007daaea88ba91c0617071e59ea03e7f72"
+  },
+  {
+   "path": "README.md",
+   "digest": "148c98beacd182ce7963c863bc88af4aeb43e3ecdaddb303426e8c92d49fe290"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "638e6a18da10fd85ba6df70cea791a9048c35298aef16af4774893d2a6840f13"
+  },
+  {
+   "path": "UPDATE.md",
+   "digest": "c58d7b8faf0699b0d35606bb343a2a4af3b9d37e0a78e2091431746cf4a51071"
+  },
+  {
+   "path": "VERSION",
+   "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+  },
+  {
+   "path": "add_transactions.py",
+   "digest": "4fb36dcf8b1b407b7dc84cd35b1be7009a60774fdaaacac4969daeda63131ade"
+  },
+  {
+   "path": "classroom.py",
+   "digest": "2b4b5a6c48672bd6e3a42eb9c21e359a2598652ff21c64af5fd89e67c5dc29e1"
+  },
+  {
+   "path": "files.json",
+   "digest": "2b7a0746a9b0a88afbc801462c9241e375b0d04ffb2d4f45848f4a33d2446e30"
+  },
+  {
+   "path": "install.py",
+   "digest": "b11173112b1ce8989b45c7d28c909a60ce89c87c55a1764f441d620cbac4fbf4"
+  },
+  {
+   "path": "leak_watch.py",
+   "digest": "58f28524d76b00ae8957798cb1429f8ca390a5b65dbaf6885840b6cde5b780ad"
+  },
+  {
+   "path": "plaid_feed.py",
+   "digest": "21998fa9e8e2cd78dd0d1444e3c20fcd6d05b1cc5ae06a977f3a8fbae75c3e57"
+  },
+  {
+   "path": "requirements.lock",
+   "digest": "53c8c3b8b0a19b68a2c0f6b48cf42d898cf4b91b8aec4907aa34c65bbe7c2b23"
+  },
+  {
+   "path": "scripts/schedule.py",
+   "digest": "a727ab1019d0a42e1899bcad5bf8a60209763228b0aac54eeedea4bbabff9914"
+  },
+  {
+   "path": "scripts/solnest_autoupdate.py",
+   "digest": "687ad3374e4c6c78915cd3d7ea6d2f11434bb36f6b1bb63a61bd4e4293dbdec7"
+  },
+  {
+   "path": "settings.example.json",
+   "digest": "1ebad5072be5b5f35ed648d96d005586060d91007290e88384dcbcc90a4ed0ef"
+  },
+  {
+   "path": "test_feed.py",
+   "digest": "daeae9338bf44549d8fe0ed3cab1f096ea0a109fce7a0307759dccb0fd7e513c"
+  }
+ ],
+ "backupFiles": [
+  {
+   "path": "CLAUDE.md",
+   "digest": "0b4ebdace1e65f5e0d2109e990314a4657947202fe030dd0deda58ecb81a0391"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "1133852dc8f8b997ad8911481a982c5ea7b3c6d65b017dec1d47c933ce2d1339"
+  },
+  {
+   "path": "files.json",
+   "digest": "945b42c4a2209d85d9e690af7898aff40c4bc1c742b326795ac3e9411d5a2f60"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "currency": "",
+  "price_rise_percent": 10,
+  "price_rise_min_dollars": 5,
+  "same_charge_percent": 3,
+  "new_lookback_days": 90,
+  "stale_pending_days": 14,
+  "stale_data_days": 35,
+  "ignore_merchants": [],
+  "merchant_aliases": {},
+  "usage_vendors": {},
+  "watch_group": {
+    "label": "",
+    "match": []
+  },
+  "accounts": {},
+  "alert": {
+    "channel": "none",
+    "telegram_chat_id": ""
+  },
+  "schedule": {
+    "day": 2,
+    "time": "09:00"
+  }
+}

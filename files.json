@@ -1,0 +1,38 @@
+[
+ {
+  "file": ".env.example",
+  "digest": "cbbcd3492495502aeea47f82e16276637a543c6ef8102e5d6add63bd05403a16"
+ },
+ {
+  "file": "VERSION",
+  "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+ },
+ {
+  "file": "add_transactions.py",
+  "digest": "4fb36dcf8b1b407b7dc84cd35b1be7009a60774fdaaacac4969daeda63131ade"
+ },
+ {
+  "file": "leak_watch.py",
+  "digest": "58f28524d76b00ae8957798cb1429f8ca390a5b65dbaf6885840b6cde5b780ad"
+ },
+ {
+  "file": "plaid_feed.py",
+  "digest": "21998fa9e8e2cd78dd0d1444e3c20fcd6d05b1cc5ae06a977f3a8fbae75c3e57"
+ },
+ {
+  "file": "requirements.lock",
+  "digest": "53c8c3b8b0a19b68a2c0f6b48cf42d898cf4b91b8aec4907aa34c65bbe7c2b23"
+ },
+ {
+  "file": "scripts/schedule.py",
+  "digest": "a727ab1019d0a42e1899bcad5bf8a60209763228b0aac54eeedea4bbabff9914"
+ },
+ {
+  "file": "settings.example.json",
+  "digest": "1ebad5072be5b5f35ed648d96d005586060d91007290e88384dcbcc90a4ed0ef"
+ },
+ {
+  "file": "test_feed.py",
+  "digest": "daeae9338bf44549d8fe0ed3cab1f096ea0a109fce7a0307759dccb0fd7e513c"
+ }
+]
